@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <title>Generador QR</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <h1>Generador de código QR</h1>
+
+  <form id="qrForm">
+    <label>
+      Texto o URL:
+      <input id="text" type="text" placeholder="https://ejemplo.com" required>
+    </label>
+    <button type="submit">Generar QR</button>
+  </form>
+
+  <div id="qrcode"></div>
+  <a id="downloadBtn" class="hidden">Descargar PNG</a>
+
+  <script src="qrcode.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
